@@ -1,8 +1,8 @@
 {
   "name": "StrasbourgRT",
   "id": "app.threert.strasbourg",
-  "version": "1.0.0",
-  "build": 1,
+  "version": "1.0.1",
+  "build": 2,
   "description": "Walk Strasbourg in winter, from the glass railway station to the half-timbered lanes and Place Kléber. Move the clock from morning to night and watch the Grand Sapin light up in the wet stone reflections.",
   "renderer": "hybrid",
   "hybrid": {
